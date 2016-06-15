@@ -1,0 +1,63 @@
+# List of inherited CSS properties
+
+> 'cause I couldn't find the fucking information about them anywhere
+
+- border-collapse
+- border-spacing
+- caption-side
+- color
+- cursor
+- direction
+- empty-cells
+- font
+- font-family
+- font-feature-settings
+- font-kerning
+- font-language-override
+- font-size
+- font-size-adjust
+- font-stretch
+- font-style
+- font-synthesis
+- font-variant
+- font-variant-alternates
+- font-variant-caps
+- font-variant-ligatures
+- font-variant-numeric
+- font-variant-position
+- font-weight
+- hyphens
+- image-orientation
+- image-rendering
+- letter-spacing
+- line-height
+- list-style
+- list-style-image
+- list-style-position
+- list-style-type
+- object-fit
+- object-position
+- orphans
+- overflow-wrap
+- pointer-events
+- quotes
+- ruby-align
+- ruby-position
+- tab-size
+- text-align
+- text-align-last
+- text-combine-upright
+- text-indent
+- text-orientation
+- text-rendering
+- text-shadow
+- text-transform
+- text-underline-position
+- visibility
+- white-space
+- widows
+- word-break
+- word-spacing
+- writing-mode
+
+Source: [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/CSS).
